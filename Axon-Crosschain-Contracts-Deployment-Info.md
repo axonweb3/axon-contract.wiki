@@ -1,7 +1,8 @@
 ## Testnet
 
 ```
-// 用户发起跨链请求时将自己的跨链资产锁定在跨链 Cell 中，其 Lock 为 crosschain-lock，而 Type 为 sUDT （根据实际跨链情况可有可无）
+// 用户发起跨链请求时将自己的跨链资产锁定在跨链 Cell 中，其 Lock 为 crosschain-lock，
+// 而 Type 为 sUDT （根据实际跨链情况可有可无）
 crosschain-lock = {
     tx_hash = "0x36f0b733b056fce35477622a818c930b35c7772ab80cf599e30575635c8fac04",
     code_hash = "0x33823dfb574bbfe453dde89eda4832c49abfb649be639c3c629c0657c7da77fb",
@@ -19,7 +20,8 @@ crosschain-request = {
 ```
 
 ```
-// 该 Lock 为存储 Axon 的跨链信息，目前为由单个角色通过 Secp256k1 来解锁和更新信息，后期将升级为由多个角色通过 BLST 来解锁和更新信息
+// 该 Lock 为存储 Axon 的跨链信息，目前为由单个角色通过 Secp256k1 来解锁和更新信息，
+// 后期将升级为由多个角色通过 BLST 来解锁和更新信息
 crosschain-metadata = {
     tx_hash = "0xbb08fe0727449919a5d9f7d8d3333d57d56730dcab9ccfd1ba6ca47c7c0ae9bf",
     code_hash = "0x4f0eac26544fe1ed861711ba7cb9379c47b792c08a7ed1e22875e4d5a2a0fdc2",
