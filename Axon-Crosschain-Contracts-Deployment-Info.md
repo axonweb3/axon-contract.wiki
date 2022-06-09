@@ -1,0 +1,28 @@
+## Testnet
+
+```
+// 用户发起跨链请求时将自己的跨链资产锁定在跨链 Cell 中，其 Lock 为 crosschain-lock，而 Type 为 sUDT （根据实际跨链情况可有可无）
+crosschain-lock = {
+    tx_hash = "0x36f0b733b056fce35477622a818c930b35c7772ab80cf599e30575635c8fac04",
+    code_hash = "0x33823dfb574bbfe453dde89eda4832c49abfb649be639c3c629c0657c7da77fb",
+    type_id = "0xed777d7be644d5aba15902acb84616f79b9445992e0c2e1c017a075157c71587"
+}
+```
+
+```
+// 用户发起跨链请求时需要附带的 Type，该 Type 放入单独的 Cell 中，该 Cell 的 Lock 为普通的 Secp256k1
+crosschain-request = {
+    tx_hash = "0x654a8fa8f5cb500de807e83ae6dabdec6474f738299e28e1470c142f97d56b47",
+    code_hash = "0xd8f9afaad8eb3e26a1ef2538bac91d68635502508358ae901941513bfe2edb1d",
+    type_id = "0x482ca73beef60c9cdc65b3cf553b0f5e28ad361b743739847d171ff471ef5358"
+}
+```
+
+```
+// 该 Lock 为存储 Axon 的跨链信息，目前为由单个角色通过 Secp256k1 来解锁和更新信息，后期将升级为由多个角色通过 BLST 来解锁和更新信息
+crosschain-metadata = {
+    tx_hash = "0xbb08fe0727449919a5d9f7d8d3333d57d56730dcab9ccfd1ba6ca47c7c0ae9bf",
+    code_hash = "0x4f0eac26544fe1ed861711ba7cb9379c47b792c08a7ed1e22875e4d5a2a0fdc2",
+    type_id = "0x58880d8e3b9ce21af9bcc0d60552db84436a19fbacb3550e1c6684ac42bccd29"
+}
+```
