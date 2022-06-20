@@ -8,6 +8,12 @@ crosschain-lock = {
     code_hash = "0x33823dfb574bbfe453dde89eda4832c49abfb649be639c3c629c0657c7da77fb",
     type_id = "0xed777d7be644d5aba15902acb84616f79b9445992e0c2e1c017a075157c71587"
 }
+
+// it's empty check, just for test
+crosschain-lock = {
+    tx_hash = "0x01524e26ec3e3004748cc9ecc6a71924e9ca5d159c7d3d6fd990b2da7017aad7",
+    code_hash = "0x97e6179be134d47ca10322a1534d8dcb65052de7e099b5556bea924137839bab",
+}
 ```
 
 ```
