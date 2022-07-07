@@ -11,8 +11,9 @@ crosschain-lock = {
 
 // it's empty check, just for test
 crosschain-lock = {
-    tx_hash = "0x01524e26ec3e3004748cc9ecc6a71924e9ca5d159c7d3d6fd990b2da7017aad7",
+    tx_hash = "0x65bb542bab44a1769379cca21c70e031d753942b272f7b6ac1b87e95d4325d24",
     code_hash = "0x97e6179be134d47ca10322a1534d8dcb65052de7e099b5556bea924137839bab",
+    type_id = "0xe6716305da395dbd3dc094695b2a6dc9160e186e41102cceac377d78a350c962"
 }
 ```
 
