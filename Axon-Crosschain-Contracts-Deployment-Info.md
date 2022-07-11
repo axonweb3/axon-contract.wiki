@@ -20,9 +20,9 @@ crosschain-lock = {
 ```
 // 用户发起跨链请求时需要附带的 Type，该 Type 放入单独的 Cell 中，该 Cell 的 Lock 为普通的 Secp256k1
 crosschain-request = {
-    tx_hash = "0x654a8fa8f5cb500de807e83ae6dabdec6474f738299e28e1470c142f97d56b47",
+    tx_hash = "0x695480b96d41a2af956f3cf86a4f1dac6ab2cf81ad143788f77183eda512b051",
     code_hash = "0xd8f9afaad8eb3e26a1ef2538bac91d68635502508358ae901941513bfe2edb1d",
-    type_id = "0x482ca73beef60c9cdc65b3cf553b0f5e28ad361b743739847d171ff471ef5358"
+    type_id = "0x34273305d827fff6272418602530560051d547c40c907f61c290de620a27a2ca"
 }
 ```
 
